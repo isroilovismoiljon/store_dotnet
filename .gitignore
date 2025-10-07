@@ -1,0 +1,17 @@
+bin/
+obj/
+.idea/
+
+
+# NuGet Packages
+*.nupkg
+packages/
+
+# Visual Studio-specific files
+.vscode/
+.vs/
+*.code-workspace
+
+# Secrets
+firebase-key.json
+appsettings.Development.json
